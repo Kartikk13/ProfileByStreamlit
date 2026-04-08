@@ -3,20 +3,20 @@ import streamlit as st
 st.title('Streamlit app')
 
 home_page = st.Page(
-    page = 'views\home.py',
+    page = 'views/home.py',
     title = 'HOME',
     #icon = ':material\thumb_up:'
 )
 
 profile_page = st.Page(
-    page = 'views\profile.py',
+    page = 'views/profile.py',
     title = 'Profile',
     #icon = ':material\user:',
     default = True  
 )
 
 contact_page = st.Page(
-    page = 'views\contact.py',
+    page = 'views/contact.py',
     title = 'Contact',
    # icon = ':material\user:',
 )
@@ -28,6 +28,6 @@ nb = st.navigation(
     }
 )
 
-st.logo('assets\logo.jpeg')
+st.logo('assets/logo.jpeg')
 st.sidebar.text("made by kartik")
 nb.run()
